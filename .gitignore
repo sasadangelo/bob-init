@@ -1,0 +1,11 @@
+src/**
+tests/**
+.pre-commit-config.yaml
+.python-version
+LICENSE
+pyproject.toml
+README.md
+uv.lock
+.venv
+node_modules/
+.secrets.baseline
